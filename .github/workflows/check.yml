@@ -1,0 +1,11 @@
+name: check
+on: pull_request
+jobs:
+  good:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 45
+  bad:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
